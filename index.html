@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Chronicles: Fantasy Forge Pro</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="forge-container">
+      <section id="screen-setup" class="app-screen">
+        <header>
+          <h1>Chronicles Forge</h1>
+          <p>
+            Configure alignment and parameters to parse the ancestral matrices.
+          </p>
+        </header>
+
+        <div class="setup-card">
+          <div class="mode-button-group">
+            <button
+              type="button"
+              class="mode-btn active"
+              id="btn-mode-char"
+              data-mode="character"
+            >
+              👤 Character
+            </button>
+            <button
+              type="button"
+              class="mode-btn"
+              id="btn-mode-fac"
+              data-mode="faction"
+            >
+              🏰 Faction
+            </button>
+          </div>
+
+          <div class="form-stack">
+            <div class="input-group">
+              <label for="faction-select">Core Lineage</label>
+              <select id="faction-select">
+                <option value="human">Humans</option>
+                <option value="elf">Elves</option>
+                <option value="dwarf">Dwarves</option>
+                <option value="orc">Orcs</option>
+                <option value="demon">Infernal Demons</option>
+                <option value="undead">Undead</option>
+                <option value="fae">Sylvan Fae</option>
+                <option value="dragon">Draconic Heirs</option>
+                <option value="beastfolk">Beastfolk</option>
+                <option value="angel">Celestial Devas</option>
+                <option value="goblin">Goblins</option>
+                <option value="vampire">Vampires</option>
+                <option value="merfolk">Sirens of the Deep</option>
+                <option value="eldritch">Eldritch Scions</option>
+                <option value="golem">Golems</option>
+              </select>
+            </div>
+
+            <div class="input-group">
+              <label for="subspecies-select">Subspecies Branch</label>
+              <select id="subspecies-select"></select>
+            </div>
+
+            <div class="input-group">
+              <label for="alignment-select">Alignment</label>
+              <select id="alignment-select" class="alignment-box-good">
+                <option value="good">Good Affiliation</option>
+                <option value="evil">Evil Affiliation</option>
+              </select>
+            </div>
+
+            <button id="forge-btn" class="primary-action-btn">
+              Forge Character
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <section id="screen-display" class="app-screen hidden">
+        <div class="top-nav-bar">
+          <button id="back-to-setup-btn" class="nav-back-link">
+            ← Return to Configurations
+          </button>
+          <span id="display-badge" class="badge">Character Profile</span>
+        </div>
+
+        <div class="output-card hidden" id="character-card">
+          <div class="card-header">
+            <div class="header-main-row">
+              <h2 id="generated-name">---</h2>
+              <span id="char-alignment-tag" class="moral-tag">Good</span>
+            </div>
+            <span id="char-sub-identity" class="sub-identity-label">-</span>
+          </div>
+          <div class="lore-section">
+            <h3>Scroll Archives & History</h3>
+            <p id="generated-lore">Data initializing...</p>
+          </div>
+          <div class="traits-grid" id="traits-grid">
+            <div class="trait-box">
+              <span class="trait-label">Measured Height</span>
+              <span class="trait-value" id="trait-height">-</span>
+            </div>
+            <div class="trait-box">
+              <span class="trait-label">Physical Frame</span>
+              <span class="trait-value" id="trait-build">-</span>
+            </div>
+            <div class="trait-box">
+              <span class="trait-label">Distinguishing Limbs</span>
+              <span class="trait-value" id="trait-limbs">-</span>
+            </div>
+            <div class="trait-box large">
+              <span class="trait-label">Anomalies & Irregularities</span>
+              <span class="trait-value" id="trait-irregularity">-</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="output-card hidden" id="faction-card">
+          <div class="card-header">
+            <div class="header-main-row">
+              <h2 id="faction-name">---</h2>
+              <span id="fac-alignment-tag" class="moral-tag">Evil</span>
+            </div>
+            <span id="fac-sub-identity" class="sub-identity-label">-</span>
+          </div>
+          <div class="lore-section">
+            <h3>Faction Mandate & Operational Lore</h3>
+            <p id="faction-lore">Data initializing...</p>
+          </div>
+          <div class="traits-grid" id="faction-details-grid">
+            <div class="trait-box">
+              <span class="trait-label">Societal Structural System</span>
+              <span class="trait-value" id="fac-gov">-</span>
+            </div>
+            <div class="trait-box">
+              <span class="trait-label">Operational Outpost Base</span>
+              <span class="trait-value" id="fac-base">-</span>
+            </div>
+            <div class="trait-box large">
+              <span class="trait-label">Core Strategic Ideology</span>
+              <span class="trait-value" id="fac-idea">-</span>
+            </div>
+            <div class="trait-box large">
+              <span class="trait-label">Cultural System Anomaly</span>
+              <span class="trait-value" id="fac-quirk">-</span>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
