@@ -1,0 +1,569 @@
+{
+  "generatorData": {
+    "human": {
+      "subspecies": [
+        "North-Realms Northerner",
+        "Equatorial Desertborn",
+        "Islander Seafarer"
+      ],
+      "good": {
+        "prefixes": ["Ald", "Val", "Ced", "Eld", "Sig", "Gid"],
+        "suffixes": ["ric", "win", "morn", "ford", "eth", "wulf"],
+        "hooks": [
+          "pledged a sacred blood oath to protect the orphan squires of the valley.",
+          "carries a glowing shard of the capital city's original protective crystal.",
+          "restored a defiled roadside sanctuary using holy silver water."
+        ],
+        "factionNames": [
+          "The High Vanguard of Light",
+          "The Sovereign Treaty of Oaths",
+          "The Order of Saint Eldric"
+        ]
+      },
+      "evil": {
+        "prefixes": ["Gar", "Roder", "Mal", "Vane", "Kael", "Gorg"],
+        "suffixes": ["brand", "vark", "thorne", "graft", "bane", "slay"],
+        "hooks": [
+          "poisoned the village wellspring to claim a minor barony title.",
+          "carries a jagged executioner blade etched with the names of fallen paladins.",
+          "was exiled for practicing forbidden blood rites within the royal tombs."
+        ],
+        "factionNames": [
+          "The Iron Crown Syndicate",
+          "The Ashen Scourge Watch",
+          "The Gilded Blood Cartel"
+        ]
+      }
+    },
+    "elf": {
+      "subspecies": [
+        "Sylvan Wood-Elf",
+        "Gilded High-Elf",
+        "Gloom-Dwelling Dark-Elf"
+      ],
+      "good": {
+        "prefixes": ["Ael", "Fael", "Thran", "Celeb", "Ili", "Lys"],
+        "suffixes": ["ion", "driel", "dor", "anior", "eth", "enor"],
+        "hooks": [
+          "spent three full centuries guarding the boundary of the Whispering Weave.",
+          "retains memory of the First Canopy before the great darkness claimed it.",
+          "seeks a lost starlight gem broken during the Primordial War."
+        ],
+        "factionNames": [
+          "The Gilded Canopy Conclave",
+          "The Silver Arch Sentinels",
+          "The Veil-Weavers Assembly"
+        ]
+      },
+      "evil": {
+        "prefixes": ["Mor", "Zil", "Mal", "Draz", "Vex", "Kael"],
+        "suffixes": ["gorn", "ndis", "thil", "vyr", "lith", "ross"],
+        "hooks": [
+          "grafted toxic nightshade roots directly into the local ley lines.",
+          "sacrificed a century of their own life force to summon a void-terror.",
+          "seeks absolute vengeance against the surface clans who blinded them."
+        ],
+        "factionNames": [
+          "The Bleeding Root Cabal",
+          "The Obsidian Web Court",
+          "The Eclipse Archon Enclave"
+        ]
+      }
+    },
+    "dwarf": {
+      "subspecies": ["Hill Dwarf", "Deep Obsidian Dwarf", "Frost-Crag Dwarf"],
+      "good": {
+        "prefixes": ["Thor", "Brim", "Thrad", "Grim", "Hroth", "Bal"],
+        "suffixes": ["in", "gar", "li", "murn", "rok", "bek"],
+        "hooks": [
+          "reforged a shattered mythic shield to protect the lower mining settlements.",
+          "survived a tunnel collapse while holding up the support beams for his crew.",
+          "seeks the holy radiant core hidden miles beneath the mountain foundation."
+        ],
+        "factionNames": [
+          "The Mountain Heart Assembly",
+          "The Ironbreaker Clan Council",
+          "The Great Khazad Union"
+        ]
+      },
+      "evil": {
+        "prefixes": ["Dwal", "Garg", "Krag", "Murn", "Thra", "Skor"],
+        "suffixes": ["krag", "murn", "bor", "grim", "gath", "dur"],
+        "hooks": [
+          "enslaved an entire tunnel system of cave beasts to speed up mining operations.",
+          "melted down historic clan heirlooms to forge high-tier siege engines.",
+          "flooded a rival clan's primary hall with burning underground magma."
+        ],
+        "factionNames": [
+          "The Desolation Core Syndicate",
+          "The Slag-Forge Overseers",
+          "The Deep Iron Tyranny"
+        ]
+      }
+    },
+    "orc": {
+      "subspecies": [
+        "Mountain Iron-Orc",
+        "Badlands Green-Orc",
+        "Subterranean Pale-Orc"
+      ],
+      "good": {
+        "prefixes": ["Grom", "Gar", "Ugr", "Brok", "Ork", "Thran"],
+        "suffixes": ["ash", "gor", "mar", "ok", "gath", "ur"],
+        "hooks": [
+          "brokered an unprecedented peace treaty with the neighboring human borderlands.",
+          "defended a mountain pass single-handedly to let his tribe flee a demon raid.",
+          "seeks to revive the ancient, non-violent shamanic agricultural ways."
+        ],
+        "factionNames": [
+          "The Earth-Mother Accord",
+          "The Dawn-Tusk Coalition",
+          "The Broken Chain Tribe"
+        ]
+      },
+      "evil": {
+        "prefixes": ["Throk", "Mog", "Krag", "Ghar", "Zor", "Vrak"],
+        "suffixes": ["gor", "mar", "skull", "gath", "mush", "vark"],
+        "hooks": [
+          "wields a brutal cleaver notched with the crests of seven innocent clan chiefs.",
+          "bears a cursed war-paint layer made from the crushed bones of his enemies.",
+          "launched an aggressive campaign to burn every forest settlement to the ground."
+        ],
+        "factionNames": [
+          "The Bloodroot Horde",
+          "The Skull-Crag Marauders",
+          "The Iron Fang Dominion"
+        ]
+      }
+    },
+    "demon": {
+      "subspecies": [
+        "Horned Pit-Fiend",
+        "Abyssal Shadow-Demon",
+        "Sulfur Hell-Beast"
+      ],
+      "good": {
+        "prefixes": ["Aza", "Bel", "Balth", "Sari", "Val", "Ign"],
+        "suffixes": ["iel", "on", "ariel", "thiel", "ius", "zuel"],
+        "hooks": [
+          "severed their own dark link contract to protect an orphaned mortal babe.",
+          "uses their inner fire exclusively to purify corrupted plague-lands.",
+          "spends centuries in meditation trying to turn their demonic blood into holy ash."
+        ],
+        "factionNames": [
+          "The Redeemed Ember League",
+          "The Penitent Pit Assembly",
+          "The Sanctuary of Outcasts"
+        ]
+      },
+      "evil": {
+        "prefixes": ["Mal", "Malok", "Xar", "Sarg", "Baal", "Gorg"],
+        "suffixes": ["or", "ith", "zuel", "gorg", "ath", "aroth"],
+        "hooks": [
+          "tortures captured surface scouts using unextinguishable soul fire.",
+          "was summoned into a monastery circle and successfully possessed the high priest.",
+          "seeks to rip open a permanent rift between the realm and the bottomless pit."
+        ],
+        "factionNames": [
+          "The Brimstone Legion",
+          "The Infernal Sovereign Houses",
+          "The Obsidian Shard Synod"
+        ]
+      }
+    },
+    "undead": {
+      "subspecies": [
+        "Reanimated Skeleton",
+        "Plague-Rot Ghoul",
+        "Spectral Corpse-Wraith"
+      ],
+      "good": {
+        "prefixes": ["Mort", "Khar", "Nec", "Oss", "Aet", "Ske"],
+        "suffixes": ["is", "un", "kar", "ith", "tor", "grave"],
+        "hooks": [
+          "acts as a silent, eternal nocturnal guardian over their family's graveyard.",
+          "woke up with no memories but still uses their broken sword to defend travelers.",
+          "seeks a peaceful way to lay themselves and their resurrected brothers to rest."
+        ],
+        "factionNames": [
+          "The Eternal Watch of Graves",
+          "The Restless Sentinels",
+          "The Silent Vigil Council"
+        ]
+      },
+      "evil": {
+        "prefixes": ["Vry", "Mal", "Nec", "Oss", "Khar", "Skor"],
+        "suffixes": ["is", "kar", "ith", "tor", "grave", "strider"],
+        "hooks": [
+          "harvests freshly buried bodies to build an experimental bone abomination.",
+          "is held together purely by a stubborn, violent vengeance curse.",
+          "drains the lifeforce out of regional livestock to patch up their decay."
+        ],
+        "factionNames": [
+          "The Ashen Crypt Horde",
+          "The Plague-Host Alliance",
+          "The Dead-Sovereign Court"
+        ]
+      }
+    },
+    "fae": {
+      "subspecies": ["Seelie Pixie-Kin", "Unseelie Satyr-Kin", "Bramble-Dryad"],
+      "good": {
+        "prefixes": ["Ober", "Tit", "Fin", "Mab", "Syl", "Aer"],
+        "suffixes": ["on", "ania", "as", "wyn", "glen", "thist"],
+        "hooks": [
+          "heals withered forest life patterns by singing ancient seasonal songs.",
+          "guides lost travelers safely out of treacherous enchanted marsh sectors.",
+          "sacrificed their golden wings to restore a dead sacred tree grove."
+        ],
+        "factionNames": [
+          "The Seelie Court Embassy",
+          "The Vernal Canopy Assembly",
+          "The Sun-Dappled Circle"
+        ]
+      },
+      "evil": {
+        "prefixes": ["Puck", "Bram", "Thist", "Gloe", "Vex", "Mor"],
+        "suffixes": ["wood", "thist", "glen", "shade", "vyr", "lith"],
+        "hooks": [
+          "lures wandering children into deep bog-traps to extract their dreams.",
+          "enforces trickster contracts that strip mortals of their memories or names.",
+          "spreads razor-sharp thorn blockades through active farming settlements."
+        ],
+        "factionNames": [
+          "The Winter Hunt Covenant",
+          "The Bramblethorn Court",
+          "The Gloom-Weave Syndicate"
+        ]
+      }
+    },
+    "dragon": {
+      "subspecies": [
+        "Chromatic Dragon-Spawn",
+        "Metallic Drake-Heir",
+        "Ethereal Wyrm-Kin"
+      ],
+      "good": {
+        "prefixes": ["Bal", "Ver", "Aet", "Pala", "Ign", "Aur"],
+        "suffixes": ["thor", "ax", "om", "os", "gorg", "um"],
+        "hooks": [
+          "acts as a living volcanic furnace to melt metal for peaceful farming tools.",
+          "is the sole protector of the last unhatched imperial golden egg clutch.",
+          "uses their thermal breath to keep high-altitude mountain sanctuaries warm."
+        ],
+        "factionNames": [
+          "The Radiant Scale Hierarchy",
+          "The Keepers of Eternal Embers",
+          "The Gilded Brood Concord"
+        ]
+      },
+      "evil": {
+        "prefixes": ["Ign", "Kry", "Pyr", "Vulkan", "Cyn", "Thrax"],
+        "suffixes": ["is", "thor", "ax", "os", "gorg", "thrax"],
+        "hooks": [
+          "demands a monthly sacrifice of livestock and gold coins from local baronies.",
+          "burned a capital trade port to the ground because someone stole a single ruby coin.",
+          "uses their acid saliva to melt away the foundations of competitive cities."
+        ],
+        "factionNames": [
+          "The Ascendant Tyrant Brood",
+          "The Pyre-Claw Desolation",
+          "The Doomsday Wyrm Horde"
+        ]
+      }
+    },
+    "beastfolk": {
+      "subspecies": [
+        "Ursin Bear-Kin",
+        "Lupine Wolf-Stalker",
+        "Leonin Feline-Kin"
+      ],
+      "good": {
+        "prefixes": ["Tor", "Ur", "Kha", "Griz", "Roar", "Bram"],
+        "suffixes": ["an", "shara", "gar", "paw", "heart", "shield"],
+        "hooks": [
+          "rescued a logging community from a massive rampaging wild beast herd.",
+          "guards the sacred boundary stones that keep dangerous elemental entities contained.",
+          "uses deep herbal medicine knowledge to heal travelers of necrotic bites."
+        ],
+        "factionNames": [
+          "The Great Pack Alliance",
+          "The Primal Guard Brotherhood",
+          "The Wildwood Tribal Synod"
+        ]
+      },
+      "evil": {
+        "prefixes": ["Fen", "Ly", "Fang", "Griz", "Scar", "Gore"],
+        "suffixes": ["ris", "can", "paw", "track", "fang", "claw"],
+        "hooks": [
+          "hunts down frontier farmers for sport under the dark phase of the moon.",
+          "destroyed an entire trading caravan to steal specialized steel hunting tools.",
+          "uses territorial blood markers to completely block access to necessary riverways."
+        ],
+        "factionNames": [
+          "The Savage Claw Hegemony",
+          "The Ravaging Pack Vanguard",
+          "The Blood-Trail War-Clan"
+        ]
+      }
+    },
+    "angel": {
+      "subspecies": [
+        "Astral Throne-Watcher",
+        "Empyrean Seraph",
+        "Solar Vanguard-Deva"
+      ],
+      "good": {
+        "prefixes": ["Ser", "Mich", "Urr", "Az", "Gab", "Rem"],
+        "suffixes": ["aph", "ael", "iel", "on", "ariel", "thiel"],
+        "hooks": [
+          "shields mortal villages from catastrophic meteoric impact events.",
+          "carries a spear forged from the very first dawn's light rays.",
+          "spends centuries writing down records of individual acts of mortal kindness."
+        ],
+        "factionNames": [
+          "The Radiant Light Dominion",
+          "The Seraphic Sword Hierarchy",
+          "The Host of High Sanctum"
+        ]
+      },
+      "evil": {
+        "prefixes": ["Val", "Zari", "Raz", "Mala", "Sari", "Urr"],
+        "suffixes": ["ius", "el", "gorg", "on", "ael", "tosh"],
+        "hooks": [
+          "wipes out entire towns if a single resident shows signs of minor magical heresy.",
+          "seeks to systematically purge all mortal flaws by removing free agency parameters.",
+          "imprisons lesser planar beings inside blinding cages of hyper-compressed light."
+        ],
+        "factionNames": [
+          "The Purge-Vanguard Syndicate",
+          "The Absolute Order Inquisition",
+          "The Iron Light Hierarchy"
+        ]
+      }
+    },
+    "goblin": {
+      "subspecies": [
+        "Cavern Grotto-Goblin",
+        "Fenland Swamp-Goblin",
+        "High-Ridge Surface-Goblin"
+      ],
+      "good": {
+        "prefixes": ["Grik", "Stitch", "Riz", "Fiz", "Blix", "Tick"],
+        "suffixes": ["wrench", "git", "zek", "bolt", "fuse", "spark"],
+        "hooks": [
+          "invented a highly reliable irrigation pump network for human farmlands.",
+          "uses their stealth traits to pickpocket corrupt politicians and hand money to peasants.",
+          "sacrificed their prize prototype mechanical wagon to carry wounded guards out of danger."
+        ],
+        "factionNames": [
+          "The Tinker-Gear Underguild",
+          "The Scrap-Iron Aid Coalition",
+          "The Clockwork Union"
+        ]
+      },
+      "evil": {
+        "prefixes": ["Snik", "Gax", "Blix", "Grik", "Riz", "Gorg"],
+        "suffixes": ["rat", "wrench", "git", "zek", "bolt", "spit"],
+        "hooks": [
+          "sabotaged a nearby fortress weapon storehouse to start an unnecessary skirmish.",
+          "stole an explicit manual of explosive wizarding formulas to threaten the city gate.",
+          "runs a highly extractive loan ring that bankrupts small farming communities."
+        ],
+        "factionNames": [
+          "The Black Market Cartel",
+          "The Scrap-Iron Raider Network",
+          "The Vile-Sewer Saboteurs"
+        ]
+      }
+    },
+    "vampire": {
+      "subspecies": ["Elder Pureblood", "Turned Half-Blood", "Feral Strigoi"],
+      "good": {
+        "prefixes": ["Carm", "Sari", "Aura", "Vlad", "Stra", "Mor"],
+        "suffixes": ["illa", "von", "dore", "is", "cul", "gond"],
+        "hooks": [
+          "refuses to drink from innocents, consuming blood exclusively from corrupt executioners.",
+          "uses their high political status to shield mortal communities from rogue monsters.",
+          "seeks an alchemical solution to cure their lineage's thirst forever."
+        ],
+        "factionNames": [
+          "The Nightfall Protective Council",
+          "The Sanguine Philanthropy Guild",
+          "The Crescent Covenant"
+        ]
+      },
+      "evil": {
+        "prefixes": ["Vlad", "Dra", "Stra", "Mor", "Mal", "Khar"],
+        "suffixes": ["is", "cul", "von", "hd", "gond", "dore"],
+        "hooks": [
+          "keeps local peasants locked in deep underground dungeons like livestock entries.",
+          "uses thrall glamor magic to force neighboring rulers to sign over territory titles.",
+          "seeks a dark artifact that will permanently filter out local solar radiation rays."
+        ],
+        "factionNames": [
+          "The Crimson Court Oligarchy",
+          "The Sanguine Dynasty Council",
+          "The Nightfall Aristocracy"
+        ]
+      }
+    },
+    "merfolk": {
+      "subspecies": [
+        "Coral Reef-Siren",
+        "Abyssal Pelagic-Kin",
+        "Arctic Ice-Siren"
+      ],
+      "good": {
+        "prefixes": ["Nere", "Tri", "Coral", "Mar", "Siren", "Aque"],
+        "suffixes": ["us", "ton", "line", "crest", "wave", "mar"],
+        "hooks": [
+          "guides storm-tossed merchant ships safely past dangerous rocky shallow systems.",
+          "cleanses dangerous alchemical waste pools dumping out from coastal laboratories.",
+          "uses their melodic songs to pacify territorial deep leviathan beasts."
+        ],
+        "factionNames": [
+          "The Pearl Sovereign Court",
+          "The Oceanic Shelter Assembly",
+          "The Deep-Water Guardian Concord"
+        ]
+      },
+      "evil": {
+        "prefixes": ["Abys", "Oce", "Nere", "Tri", "Siren", "Hydr"],
+        "suffixes": ["us", "is", "crest", "wave", "a", "line"],
+        "hooks": [
+          "creates massive rogue tidal wave formations to capsize trading ships.",
+          "lures naval captains to their deaths on razor reefs via target audio manipulation.",
+          "uses toxic deep sea venoms to ruin shoreline coastal drinking wells."
+        ],
+        "factionNames": [
+          "The Abyssal Trench Covenant",
+          "The Drowning Wave Alliance",
+          "The Siren Maw Dominion"
+        ]
+      }
+    },
+    "eldritch": {
+      "subspecies": [
+        "Deep-One Aberration",
+        "Void-Born Stalker",
+        "Cosmic Larva-Scion"
+      ],
+      "good": {
+        "prefixes": ["Yog", "Ny", "Aza", "Xor", "Cthu", "Kth"],
+        "suffixes": ["ath", "ul", "oth", "arl", "eth", "og"],
+        "hooks": [
+          "uses their chaotic extra-dimensional anatomy to absorb dangerous magical explosions.",
+          "whispers true solutions to cosmic mathematical architecture onto sleeping scholars.",
+          "keeps watch on reality boundary tears to seal them from incoming horrors."
+        ],
+        "factionNames": [
+          "The Outer Gate Wardens",
+          "The Order of Benign Whispers",
+          "The Cosmic Patchwork Synod"
+        ]
+      },
+      "evil": {
+        "prefixes": ["Xor", "Cthu", "Yog", "Ny", "Aza", "Hast"],
+        "suffixes": ["ath", "ul", "oth", "arl", "eth", "ryon"],
+        "hooks": [
+          "drives entire farming communities completely insane by broadcasting geometry nightmares.",
+          "their dark blood lines run cold, permanently corroding all local soil health markers.",
+          "sacrifices high priests to accelerate the arrival of the outer-star arrays."
+        ],
+        "factionNames": [
+          "The Whispering Void Synod",
+          "The Outer Star Congregation",
+          "The Unfathomable Cult Consensus"
+        ]
+      }
+    },
+    "golem": {
+      "subspecies": [
+        "Runic Stone-Gargoyle",
+        "Forged Iron-Automaton",
+        "Sacred Clay-Guardian"
+      ],
+      "good": {
+        "prefixes": ["Rune", "Gran", "Clay", "Core", "Tal", "Mon"],
+        "suffixes": ["um", "ox", "ian", "us", "olith", "forge"],
+        "hooks": [
+          "stands perfectly still for decades acting as a public bridge for flooded streams.",
+          "carries an ancient library repository securely embedded deep within its stone core.",
+          "follows a programming command to clean up regional war debris forever."
+        ],
+        "factionNames": [
+          "The Unbound Sentinels Registry",
+          "The Runestone Protector Monoliths",
+          "The Sacred Clay Shelters"
+        ]
+      },
+      "evil": {
+        "prefixes": ["Obsid", "Iron", "Core", "Mon", "Tal", "Rune"],
+        "suffixes": ["ite", "ox", "us", "olith", "forge", "um"],
+        "hooks": [
+          "crushes incoming wildlife habitats under a rigid infrastructure expansion path.",
+          "uses high thermal exhaust output ports to dry up neighboring farmland water setups.",
+          "follows a corrupted master command script to terminate all non-mechanical life forms."
+        ],
+        "factionNames": [
+          "The Autonomous Forge Engine",
+          "The Iron Overlord Monolith Council",
+          "The Unbound Crusher Registry"
+        ]
+      }
+    }
+  },
+  "physicalTraits": {
+    "build": [
+      "slender and wiry",
+      "broad-shouldered and imposing",
+      "compact and agile",
+      "towering and angular",
+      "stocky and heavily armored"
+    ],
+    "limbs": [
+      "long, elegant fingers",
+      "hands heavily calloused from war-hammer use",
+      "scarred, muscular forearms",
+      "unusually elongated fingers perfect for spellcrafting"
+    ],
+    "irregularities": [
+      "a faint, glowing magical mark shaped like an ancient rune symbol",
+      "one eye that brightly reflects torch light like a wolf's in the pitch dark",
+      "a deep nervous habit of tracing old script letters into the dirt",
+      "a striking patch of calcified, scale-like armor plating over their shoulder",
+      "eyes that shift colors depending on the proximity of active magic lines"
+    ]
+  },
+  "factionMatrix": {
+    "governance": [
+      "A rigid feudal monarchy bound by ancestral lineage bloodlines",
+      "A decentralized system of nomadic wilderness clans and warpacks",
+      "A strict magical meritocracy ruled by an elite high wizard council",
+      "An autonomous military stratocracy operating from high stone forts",
+      "A holy ecclesiastical synod guided entirely by divine scriptures"
+    ],
+    "ideology": [
+      "obsessed with preserving pre-collapse historical ruin metrics",
+      "driven by a fanatic preservation of natural wilderness layout parameters",
+      "dedicated to the aggressive gathering and locking away of unstable artifacts",
+      "seeking absolute structural dominance over regional trading trade ports",
+      "focused entirely on achieving spiritual or physical elevation through alchemy"
+    ],
+    "foundations": [
+      "Deep mountain strongholds carved into the living bedrock",
+      "Sprawling, canopy-suspended forest treetop networks",
+      "Isolated volcanic fortresses built over liquid magma currents",
+      "Rundown, bone-strewn plains ruins from historical wars",
+      "Secret subterranean vault networks sealed behind runic heavy doors"
+    ],
+    "quirks": [
+      "They completely outlaw the practice of raw elemental conjuration.",
+      "Every citizen carries a carved wooden tablet documenting family crimes.",
+      "They communicate military strategies exclusively through encoded melodic whistles.",
+      "Their leadership shifts whenever a shooting star crosses the northern sky sector.",
+      "They use ancient monster bones instead of precious metal coins for commerce."
+    ]
+  }
+}
